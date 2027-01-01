@@ -5,7 +5,7 @@
 <h1 align="center">MX Tool Swapper</h1>
 
 <p align="center">
-  A client-side Fabric mod for Minecraft 26.3 that puts the right item in your hand for you:<br>
+  A client-side Fabric mod for Minecraft 26.4 that puts the right item in your hand for you:<br>
   the best tool when mining, the best weapon when fighting and your elytra when you take off.
 </p>
 
@@ -66,15 +66,15 @@ All settings can be changed in game through [Mod Menu](https://modrinth.com/mod/
 
 | Mod | Version |
 |---|---|
-| Minecraft | 26.3 |
-| [Fabric Loader](https://fabricmc.net/) | 0.19.0 or newer |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | for 26.3 |
-| [Cloth Config](https://modrinth.com/mod/cloth-config) | 26.3.x |
+| Minecraft | 26.4 |
+| [Fabric Loader](https://fabricmc.net/) | 0.20.0 or newer |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | for 26.4 |
+| [Cloth Config](https://modrinth.com/mod/cloth-config) | 26.4.x |
 | [Mod Menu](https://modrinth.com/mod/modmenu) | optional, needed for the in-game settings screen |
 
 ## Installation
 
-1. Install Fabric Loader for Minecraft 26.3.
+1. Install Fabric Loader for Minecraft 26.4.
 2. Put Fabric API, Cloth Config and optionally Mod Menu into your `mods` folder.
 3. Put `MXToolSwapper-<version>.jar` into your `mods` folder.
 
