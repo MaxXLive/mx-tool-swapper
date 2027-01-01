@@ -35,8 +35,12 @@ fi
 
 previous=$(git tag --list "${prefix}*" | grep -E "$semver_re" | sort -V | tail -n 1 || true)
 
-# Changelog range: since the most recent release tag of any format or mc version
-last_any=$(git tag --list | grep -E "^v.*-([0-9]+\.[0-9]+\.[0-9]+|patch-[0-9]+|[0-9]{4})$" | sort -V | tail -1 || true)
+# Changelog range: since the most recent release tag of any mc version. Semver tags win over the older
+# formats, because sort -V would put v26.3-patch-2 after v26.3-1.0.0
+last_any=$(git tag --list | grep -E "^v.*-[0-9]+\.[0-9]+\.[0-9]+$" | sort -V | tail -n 1 || true)
+if [[ -z "$last_any" ]]; then
+    last_any=$(git tag --list | grep -E "^v.*-(patch-[0-9]+|[0-9]{4})$" | sort -V | tail -n 1 || true)
+fi
 range="HEAD"
 [[ -n "$last_any" ]] && range="${last_any}..HEAD"
 
